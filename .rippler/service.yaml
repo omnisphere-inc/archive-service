@@ -1,0 +1,3 @@
+service: archive-service
+dependencies:
+  - docs-service
